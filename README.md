@@ -1,0 +1,2 @@
+# brightbizz.io
+Inventory
